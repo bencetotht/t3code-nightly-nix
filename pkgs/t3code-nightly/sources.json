@@ -1,24 +1,24 @@
 {
-  "version": "0.1.14-nightly.20261128.5385",
+  "version": "0.1.14-nightly.20261129.5438",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261128.5385/T3-Code-0.1.14-nightly.20261128.5385-amd64.deb",
-        "hash": "sha256-VKoVjvh0NZIVXttMINAgtFoJQYSkrBMKfaK8zz6HJBE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/T3-Code-0.1.14-nightly.20261129.5438-amd64.deb",
+        "hash": "sha256-QhUgqNmF3OBzOl6MQqLSyQ+IFopTzX9HWQnuIMzI+38="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261128.5385/t3-0.1.14-nightly.20261128.5385-linux-x64.tar.gz",
-        "hash": "sha256-J/aJ2kBMQBW9spWZ9AlZNuTvnP+r+05xU5a6YE0jE8Q="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/t3-0.1.14-nightly.20261129.5438-linux-x64.tar.gz",
+        "hash": "sha256-kVdmavQf0OnffHcE2T02mk+VIW/edleOfgF6UnkU5Gk="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261128.5385/T3-Code-0.1.14-nightly.20261128.5385-arm64.deb",
-        "hash": "sha256-yJNEX0a5GmTogJiPYJjUvXaQlEFZVbTN1ucZ1TlggJI="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/T3-Code-0.1.14-nightly.20261129.5438-arm64.deb",
+        "hash": "sha256-aYEWaIzEy95Um9/qwJNk4JwgcCKJ5MQiJd2et4dNxhw="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261128.5385/t3-0.1.14-nightly.20261128.5385-linux-arm64.tar.gz",
-        "hash": "sha256-/JqT4WtaXpJQ5HK32JgLHsffb4beDgGvzhaI7QGLV7M="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/t3-0.1.14-nightly.20261129.5438-linux-arm64.tar.gz",
+        "hash": "sha256-+A3o3oRVGsjZ0b0WxkCvevqVKaTrK47RLnk36jtu9XA="
       }
     }
   }
