@@ -1,24 +1,24 @@
 {
-  "version": "0.1.14-nightly.20261129.5438",
+  "version": "0.1.14-nightly.20261130.5492",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/T3-Code-0.1.14-nightly.20261129.5438-amd64.deb",
-        "hash": "sha256-QhUgqNmF3OBzOl6MQqLSyQ+IFopTzX9HWQnuIMzI+38="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/T3-Code-0.1.14-nightly.20261130.5492-amd64.deb",
+        "hash": "sha256-qPF/hc5gj+RHnl+T8E8k+L7+Yqz9zXYH3pJUl0tr5tY="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/t3-0.1.14-nightly.20261129.5438-linux-x64.tar.gz",
-        "hash": "sha256-kVdmavQf0OnffHcE2T02mk+VIW/edleOfgF6UnkU5Gk="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/t3-0.1.14-nightly.20261130.5492-linux-x64.tar.gz",
+        "hash": "sha256-xmrlr8rM6TYPX2FVdrMK3zKUIK5XM8Bf/QrA6/JcPGw="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/T3-Code-0.1.14-nightly.20261129.5438-arm64.deb",
-        "hash": "sha256-aYEWaIzEy95Um9/qwJNk4JwgcCKJ5MQiJd2et4dNxhw="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/T3-Code-0.1.14-nightly.20261130.5492-arm64.deb",
+        "hash": "sha256-rgbMDYzxOfA80z03ghlkskjsVp8nbFbLfLbUQSSTsL0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261129.5438/t3-0.1.14-nightly.20261129.5438-linux-arm64.tar.gz",
-        "hash": "sha256-+A3o3oRVGsjZ0b0WxkCvevqVKaTrK47RLnk36jtu9XA="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/t3-0.1.14-nightly.20261130.5492-linux-arm64.tar.gz",
+        "hash": "sha256-F2hLwvlPr8gEExVuw6gY3aknIrrUoL1iY7Dl6w02vDM="
       }
     }
   }
