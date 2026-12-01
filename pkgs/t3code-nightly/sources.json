@@ -1,24 +1,24 @@
 {
-  "version": "0.1.14-nightly.20261130.5492",
+  "version": "0.1.14-nightly.20261201.5564",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/T3-Code-0.1.14-nightly.20261130.5492-amd64.deb",
-        "hash": "sha256-qPF/hc5gj+RHnl+T8E8k+L7+Yqz9zXYH3pJUl0tr5tY="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261201.5564/T3-Code-0.1.14-nightly.20261201.5564-amd64.deb",
+        "hash": "sha256-H+4aK/yh6hKoFed8WJR4VVhr7cXNERgL204pAmODXl0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/t3-0.1.14-nightly.20261130.5492-linux-x64.tar.gz",
-        "hash": "sha256-xmrlr8rM6TYPX2FVdrMK3zKUIK5XM8Bf/QrA6/JcPGw="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261201.5564/t3-0.1.14-nightly.20261201.5564-linux-x64.tar.gz",
+        "hash": "sha256-m+J3QJaDPCItRtxl3XqGhwW0b/b43EUdoB49pEPUUYY="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/T3-Code-0.1.14-nightly.20261130.5492-arm64.deb",
-        "hash": "sha256-rgbMDYzxOfA80z03ghlkskjsVp8nbFbLfLbUQSSTsL0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261201.5564/T3-Code-0.1.14-nightly.20261201.5564-arm64.deb",
+        "hash": "sha256-iWF1uU7sg/Oe8AHVATxSQs2fuqVTK6+nn2rwdjLKzC0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261130.5492/t3-0.1.14-nightly.20261130.5492-linux-arm64.tar.gz",
-        "hash": "sha256-F2hLwvlPr8gEExVuw6gY3aknIrrUoL1iY7Dl6w02vDM="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261201.5564/t3-0.1.14-nightly.20261201.5564-linux-arm64.tar.gz",
+        "hash": "sha256-ZVO8sgSBt3vgMcVtLWwHCx2ClZ4NZZmRqAOMaT7PnlU="
       }
     }
   }
