@@ -1,24 +1,24 @@
 {
-  "version": "0.1.14-nightly.20261203.5637",
+  "version": "0.1.14-nightly.20261204.5690",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261203.5637/T3-Code-0.1.14-nightly.20261203.5637-amd64.deb",
-        "hash": "sha256-rzUCC4o5/mua1JBToGHelJQwpcIeG+/UbrX1munsfN0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/T3-Code-0.1.14-nightly.20261204.5690-amd64.deb",
+        "hash": "sha256-xxQHKjye2zYt1kyaC23WPiiaibGIvdvmgq+C8iOeqmQ="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261203.5637/t3-0.1.14-nightly.20261203.5637-linux-x64.tar.gz",
-        "hash": "sha256-kjYPM7TtImR/ZgN6Sax7naXIei/nytolNX9RxGuS4FQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/t3-0.1.14-nightly.20261204.5690-linux-x64.tar.gz",
+        "hash": "sha256-/9A2v8px4bX7gSSucvWxci/u8mkeelgTQMZa/tl3JI4="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261203.5637/T3-Code-0.1.14-nightly.20261203.5637-arm64.deb",
-        "hash": "sha256-LaKvB9/RDLjXp8W3hXdZGM7PFrs1NbiuQOmcluTnJuE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/T3-Code-0.1.14-nightly.20261204.5690-arm64.deb",
+        "hash": "sha256-OtnjYg3qQwgfJynsX/mExWQshTM9zT2N+lNltol7uz4="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261203.5637/t3-0.1.14-nightly.20261203.5637-linux-arm64.tar.gz",
-        "hash": "sha256-v+Vt+lH3SdK+fjISMnNIpyvVkrS1IqXqoOiya5mcSiE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/t3-0.1.14-nightly.20261204.5690-linux-arm64.tar.gz",
+        "hash": "sha256-GcdqmhrQXdcD3cutECv+hIrYhz9GX2slQAfnqi11LlI="
       }
     }
   }
