@@ -1,24 +1,24 @@
 {
-  "version": "0.1.14-nightly.20261204.5690",
+  "version": "0.1.14-nightly.20261205.5765",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/T3-Code-0.1.14-nightly.20261204.5690-amd64.deb",
-        "hash": "sha256-xxQHKjye2zYt1kyaC23WPiiaibGIvdvmgq+C8iOeqmQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261205.5765/T3-Code-0.1.14-nightly.20261205.5765-amd64.deb",
+        "hash": "sha256-znHtn2wXbEYa4x14AcpiNcOw7obWKaBTRTNc7WTV/2I="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/t3-0.1.14-nightly.20261204.5690-linux-x64.tar.gz",
-        "hash": "sha256-/9A2v8px4bX7gSSucvWxci/u8mkeelgTQMZa/tl3JI4="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261205.5765/t3-0.1.14-nightly.20261205.5765-linux-x64.tar.gz",
+        "hash": "sha256-u2KPoIIPMDqgMTYBVYL+SwFMyRLlBCtbOnuWJwt08q8="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/T3-Code-0.1.14-nightly.20261204.5690-arm64.deb",
-        "hash": "sha256-OtnjYg3qQwgfJynsX/mExWQshTM9zT2N+lNltol7uz4="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261205.5765/T3-Code-0.1.14-nightly.20261205.5765-arm64.deb",
+        "hash": "sha256-J9ywejooA40TwwHpTHgxavjrYDTUYBJmb1l8nt6sk10="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5690/t3-0.1.14-nightly.20261204.5690-linux-arm64.tar.gz",
-        "hash": "sha256-GcdqmhrQXdcD3cutECv+hIrYhz9GX2slQAfnqi11LlI="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261205.5765/t3-0.1.14-nightly.20261205.5765-linux-arm64.tar.gz",
+        "hash": "sha256-RFVkDZno2snvscwZihFDBFtnJAzPpwjqBjhHSjF4j60="
       }
     }
   }
