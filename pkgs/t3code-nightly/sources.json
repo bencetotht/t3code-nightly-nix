@@ -1,24 +1,24 @@
 {
-  "version": "0.1.15-nightly.20261206.5812",
+  "version": "0.1.15-nightly.20261207.5864",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261206.5812/T3-Code-0.1.15-nightly.20261206.5812-amd64.deb",
-        "hash": "sha256-GWTavbqEm8mpBJV2bhp2KrczIikr8tSq4oQAikSFWwc="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/T3-Code-0.1.15-nightly.20261207.5864-amd64.deb",
+        "hash": "sha256-TppjJDzEip5lT45i61RvEmzzTtBr2j8N20lvIMnE3c0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261206.5812/t3-0.1.15-nightly.20261206.5812-linux-x64.tar.gz",
-        "hash": "sha256-pDyPaKc5ebpf3qT+YMNkS5n2jQa1u1S/RmTEn0km/QM="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/t3-0.1.15-nightly.20261207.5864-linux-x64.tar.gz",
+        "hash": "sha256-wuejiKrZrQDcZZkkkk1TJRHkEV+dn/wcpgJGhz5g9eQ="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261206.5812/T3-Code-0.1.15-nightly.20261206.5812-arm64.deb",
-        "hash": "sha256-FVK68DJ8GNdNdCbPg9IQqQcwNfT5EMR1LETcZAZS9SI="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/T3-Code-0.1.15-nightly.20261207.5864-arm64.deb",
+        "hash": "sha256-L58C955P7JDPgOsevO431xJTozb8VHHLTap82jG0jy4="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261206.5812/t3-0.1.15-nightly.20261206.5812-linux-arm64.tar.gz",
-        "hash": "sha256-sAUUYofkhhS6dRX2gHbAP6iLsuR4Wybw6O/GDVbgO5U="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/t3-0.1.15-nightly.20261207.5864-linux-arm64.tar.gz",
+        "hash": "sha256-RRw/ma+ohl2CflLfsZA8tDvRNL0PYCeFvhKfKjQYDig="
       }
     }
   }
