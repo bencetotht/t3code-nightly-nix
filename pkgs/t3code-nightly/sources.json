@@ -1,24 +1,24 @@
 {
-  "version": "0.1.15-nightly.20261207.5864",
+  "version": "0.1.16-nightly.20261208.5905",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/T3-Code-0.1.15-nightly.20261207.5864-amd64.deb",
-        "hash": "sha256-TppjJDzEip5lT45i61RvEmzzTtBr2j8N20lvIMnE3c0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/T3-Code-0.1.16-nightly.20261208.5905-amd64.deb",
+        "hash": "sha256-CzTrg1YXI/ejbHHuCzOeEe2wh5DlSQI/jyc96gY0Fso="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/t3-0.1.15-nightly.20261207.5864-linux-x64.tar.gz",
-        "hash": "sha256-wuejiKrZrQDcZZkkkk1TJRHkEV+dn/wcpgJGhz5g9eQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/t3-0.1.16-nightly.20261208.5905-linux-x64.tar.gz",
+        "hash": "sha256-8P9Cgf95h1lgYlLXnSF1o3SpTJ2XbzuNihKPOiIDgNE="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/T3-Code-0.1.15-nightly.20261207.5864-arm64.deb",
-        "hash": "sha256-L58C955P7JDPgOsevO431xJTozb8VHHLTap82jG0jy4="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/T3-Code-0.1.16-nightly.20261208.5905-arm64.deb",
+        "hash": "sha256-ZQ7inGMxXLor6iKay8L9UCt/0lxQVy/reO0eSUMeRn0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15-nightly.20261207.5864/t3-0.1.15-nightly.20261207.5864-linux-arm64.tar.gz",
-        "hash": "sha256-RRw/ma+ohl2CflLfsZA8tDvRNL0PYCeFvhKfKjQYDig="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/t3-0.1.16-nightly.20261208.5905-linux-arm64.tar.gz",
+        "hash": "sha256-yAj5uVS6F+6F4/snUqbA5CSkLbeb5YQ5UUvOxpYeNAQ="
       }
     }
   }
