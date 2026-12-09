@@ -1,24 +1,24 @@
 {
-  "version": "0.1.16-nightly.20261208.5905",
+  "version": "0.1.16-nightly.20261209.5967",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/T3-Code-0.1.16-nightly.20261208.5905-amd64.deb",
-        "hash": "sha256-CzTrg1YXI/ejbHHuCzOeEe2wh5DlSQI/jyc96gY0Fso="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/T3-Code-0.1.16-nightly.20261209.5967-amd64.deb",
+        "hash": "sha256-I8YUoyO47LXuGfqh6K4pXZ1v+775lKAQJ2s/QRScLig="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/t3-0.1.16-nightly.20261208.5905-linux-x64.tar.gz",
-        "hash": "sha256-8P9Cgf95h1lgYlLXnSF1o3SpTJ2XbzuNihKPOiIDgNE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/t3-0.1.16-nightly.20261209.5967-linux-x64.tar.gz",
+        "hash": "sha256-VIfVKQmLULpVm80Q0PPA2dvg2QoRXy5W6aT+/MFihPo="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/T3-Code-0.1.16-nightly.20261208.5905-arm64.deb",
-        "hash": "sha256-ZQ7inGMxXLor6iKay8L9UCt/0lxQVy/reO0eSUMeRn0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/T3-Code-0.1.16-nightly.20261209.5967-arm64.deb",
+        "hash": "sha256-CBdWjIXL79kUfz2NlHp30dpThTNnpA7pDZKcBy0iw0o="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261208.5905/t3-0.1.16-nightly.20261208.5905-linux-arm64.tar.gz",
-        "hash": "sha256-yAj5uVS6F+6F4/snUqbA5CSkLbeb5YQ5UUvOxpYeNAQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/t3-0.1.16-nightly.20261209.5967-linux-arm64.tar.gz",
+        "hash": "sha256-iZorPskS9k1CkbsoJwzwbWn30nseUjXSseUKzKn+br4="
       }
     }
   }
