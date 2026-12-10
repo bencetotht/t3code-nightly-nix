@@ -1,24 +1,24 @@
 {
-  "version": "0.1.16-nightly.20261209.5967",
+  "version": "0.1.16-nightly.20261210.6030",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/T3-Code-0.1.16-nightly.20261209.5967-amd64.deb",
-        "hash": "sha256-I8YUoyO47LXuGfqh6K4pXZ1v+775lKAQJ2s/QRScLig="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261210.6030/T3-Code-0.1.16-nightly.20261210.6030-amd64.deb",
+        "hash": "sha256-ZwMvVgBt3IsZ4ACocWaRrtLYrneYVP+p3wjdzQlNNOs="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/t3-0.1.16-nightly.20261209.5967-linux-x64.tar.gz",
-        "hash": "sha256-VIfVKQmLULpVm80Q0PPA2dvg2QoRXy5W6aT+/MFihPo="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261210.6030/t3-0.1.16-nightly.20261210.6030-linux-x64.tar.gz",
+        "hash": "sha256-3Hbz+Y82xGtL5a2U7YVn6uL+Ek233MJFcgmGn9rYPrA="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/T3-Code-0.1.16-nightly.20261209.5967-arm64.deb",
-        "hash": "sha256-CBdWjIXL79kUfz2NlHp30dpThTNnpA7pDZKcBy0iw0o="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261210.6030/T3-Code-0.1.16-nightly.20261210.6030-arm64.deb",
+        "hash": "sha256-aEv2oLl5EYaF56Blrn0J3iWkjVEAbBd4X8g5vQ7R+A8="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261209.5967/t3-0.1.16-nightly.20261209.5967-linux-arm64.tar.gz",
-        "hash": "sha256-iZorPskS9k1CkbsoJwzwbWn30nseUjXSseUKzKn+br4="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16-nightly.20261210.6030/t3-0.1.16-nightly.20261210.6030-linux-arm64.tar.gz",
+        "hash": "sha256-Lo/Fpv0adTdwOg55hBE/Jf9KCkW6w3oi9rCpZqvnmdw="
       }
     }
   }
