@@ -1,24 +1,24 @@
 {
-  "version": "0.1.17-nightly.20261214.6235",
+  "version": "0.1.17-nightly.20261215.6288",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261214.6235/T3-Code-0.1.17-nightly.20261214.6235-amd64.deb",
-        "hash": "sha256-KkQ2uOPb2XwFd90vNqh6qm7B8pXKcRwV5TpdexfaN+w="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261215.6288/T3-Code-0.1.17-nightly.20261215.6288-amd64.deb",
+        "hash": "sha256-Np1jNbi5dswB6hYhLoYaatgZ3eQVJLyTDHiLXK4tJBs="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261214.6235/t3-0.1.17-nightly.20261214.6235-linux-x64.tar.gz",
-        "hash": "sha256-Og5IZUgYQ167WuHBHju6oMu7zwYPuxG3D/nmD2szbbQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261215.6288/t3-0.1.17-nightly.20261215.6288-linux-x64.tar.gz",
+        "hash": "sha256-yf9idtPGPx1Gr+MKwA/AVJduKwhtJNeVpsDnUlR+3Vk="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261214.6235/T3-Code-0.1.17-nightly.20261214.6235-arm64.deb",
-        "hash": "sha256-ItCTriTHajGnK17G6LmgwovRXiioaN02g++AHgagKD8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261215.6288/T3-Code-0.1.17-nightly.20261215.6288-arm64.deb",
+        "hash": "sha256-TpHbYsLGFtjF2g334bgYNOffWyVmLFIE33dfappghos="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261214.6235/t3-0.1.17-nightly.20261214.6235-linux-arm64.tar.gz",
-        "hash": "sha256-8tnGI0HPxgnvF54oQthFfzxxYmNi2odhTtiaJzK2rBI="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261215.6288/t3-0.1.17-nightly.20261215.6288-linux-arm64.tar.gz",
+        "hash": "sha256-0IF4ulBPLf9JE8RNTOuSWmlx4lYhV6AvJUqw3AvsqvI="
       }
     }
   }
