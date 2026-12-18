@@ -1,24 +1,24 @@
 {
-  "version": "0.1.17-nightly.20261217.6360",
+  "version": "0.1.17-nightly.20261218.6412",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/T3-Code-0.1.17-nightly.20261217.6360-amd64.deb",
-        "hash": "sha256-51SrBKkvgZ4fYhYazw7qNAW225CRRMzA4DzvqE62yfE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/T3-Code-0.1.17-nightly.20261218.6412-amd64.deb",
+        "hash": "sha256-WqLa5G733kz5UdqDuWPDY17ESUZNy2Bnm0u/FLjlohI="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/t3-0.1.17-nightly.20261217.6360-linux-x64.tar.gz",
-        "hash": "sha256-kAxMb65nEpaQiTK4DGDtZzouGmC3F0PeDwQxBXqxOTc="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/t3-0.1.17-nightly.20261218.6412-linux-x64.tar.gz",
+        "hash": "sha256-c760c+se/8XJIV+mOuzWu8Y8DoLv62kHeXeAvuuq+yE="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/T3-Code-0.1.17-nightly.20261217.6360-arm64.deb",
-        "hash": "sha256-UTKz18QUN51jCYKeTriThpKUwf+Cw1NvONxawc+hWEw="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/T3-Code-0.1.17-nightly.20261218.6412-arm64.deb",
+        "hash": "sha256-87weQD+po+x7k09NB9RSZADpoPu1ZZVQKjB5TWJ6GV8="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261217.6360/t3-0.1.17-nightly.20261217.6360-linux-arm64.tar.gz",
-        "hash": "sha256-95oG1SCoTv466aBs32qVYwB72+eAUaELCsq5spJz0vA="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/t3-0.1.17-nightly.20261218.6412-linux-arm64.tar.gz",
+        "hash": "sha256-8BeZC+0efYk+faFCg8t+HpQ1XfzKoDKffvDM5Wxv8ZI="
       }
     }
   }
