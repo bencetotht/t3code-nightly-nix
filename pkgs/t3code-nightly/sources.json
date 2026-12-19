@@ -1,24 +1,24 @@
 {
-  "version": "0.1.17-nightly.20261218.6412",
+  "version": "0.1.18-nightly.20261219.6465",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/T3-Code-0.1.17-nightly.20261218.6412-amd64.deb",
-        "hash": "sha256-WqLa5G733kz5UdqDuWPDY17ESUZNy2Bnm0u/FLjlohI="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/T3-Code-0.1.18-nightly.20261219.6465-amd64.deb",
+        "hash": "sha256-msDBuCQodyQTcDlwJd4ZjOF8XTSOS7SDTzhMJNeUs1A="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/t3-0.1.17-nightly.20261218.6412-linux-x64.tar.gz",
-        "hash": "sha256-c760c+se/8XJIV+mOuzWu8Y8DoLv62kHeXeAvuuq+yE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/t3-0.1.18-nightly.20261219.6465-linux-x64.tar.gz",
+        "hash": "sha256-ybgq99TFXdZzohK3j7Mw/WgP8eM4ysHkhTtLyqqMU04="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/T3-Code-0.1.17-nightly.20261218.6412-arm64.deb",
-        "hash": "sha256-87weQD+po+x7k09NB9RSZADpoPu1ZZVQKjB5TWJ6GV8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/T3-Code-0.1.18-nightly.20261219.6465-arm64.deb",
+        "hash": "sha256-dPhjFdUfohdhd/264kkZhyR0KKssgImpyrzO5p8N0PU="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17-nightly.20261218.6412/t3-0.1.17-nightly.20261218.6412-linux-arm64.tar.gz",
-        "hash": "sha256-8BeZC+0efYk+faFCg8t+HpQ1XfzKoDKffvDM5Wxv8ZI="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/t3-0.1.18-nightly.20261219.6465-linux-arm64.tar.gz",
+        "hash": "sha256-wPnGqJsNc8TgAppOqhC4zeZyLGrVm5F9AQ3lDwKb24U="
       }
     }
   }
