@@ -1,24 +1,24 @@
 {
-  "version": "0.1.18-nightly.20261219.6465",
+  "version": "0.1.18-nightly.20261220.6504",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/T3-Code-0.1.18-nightly.20261219.6465-amd64.deb",
-        "hash": "sha256-msDBuCQodyQTcDlwJd4ZjOF8XTSOS7SDTzhMJNeUs1A="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/T3-Code-0.1.18-nightly.20261220.6504-amd64.deb",
+        "hash": "sha256-AcKCIm+8YhMPj1i+a7Q/IpiQ5lKu6rUoejx5C9791n0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/t3-0.1.18-nightly.20261219.6465-linux-x64.tar.gz",
-        "hash": "sha256-ybgq99TFXdZzohK3j7Mw/WgP8eM4ysHkhTtLyqqMU04="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/t3-0.1.18-nightly.20261220.6504-linux-x64.tar.gz",
+        "hash": "sha256-cL7YU0dq/58PV0ODIl5woGDW4nw+nGjmaBfO2P2FDwk="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/T3-Code-0.1.18-nightly.20261219.6465-arm64.deb",
-        "hash": "sha256-dPhjFdUfohdhd/264kkZhyR0KKssgImpyrzO5p8N0PU="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/T3-Code-0.1.18-nightly.20261220.6504-arm64.deb",
+        "hash": "sha256-8R/X1RbPXBbkuvehENJfYVaVFsuHBN9fjj8XnjPABt0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261219.6465/t3-0.1.18-nightly.20261219.6465-linux-arm64.tar.gz",
-        "hash": "sha256-wPnGqJsNc8TgAppOqhC4zeZyLGrVm5F9AQ3lDwKb24U="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/t3-0.1.18-nightly.20261220.6504-linux-arm64.tar.gz",
+        "hash": "sha256-9pVfwQDWR9aHMcCMf6tp7KqtSCB4pltYLJK2hefpkHY="
       }
     }
   }
