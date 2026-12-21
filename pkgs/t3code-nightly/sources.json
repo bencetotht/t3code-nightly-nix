@@ -1,24 +1,24 @@
 {
-  "version": "0.1.18-nightly.20261220.6504",
+  "version": "0.1.18-nightly.20261221.6574",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/T3-Code-0.1.18-nightly.20261220.6504-amd64.deb",
-        "hash": "sha256-AcKCIm+8YhMPj1i+a7Q/IpiQ5lKu6rUoejx5C9791n0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/T3-Code-0.1.18-nightly.20261221.6574-amd64.deb",
+        "hash": "sha256-0Jdp13Ry9fzEjR7q5NOBf9WH8HmcVZFTOTheEDkPMJQ="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/t3-0.1.18-nightly.20261220.6504-linux-x64.tar.gz",
-        "hash": "sha256-cL7YU0dq/58PV0ODIl5woGDW4nw+nGjmaBfO2P2FDwk="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/t3-0.1.18-nightly.20261221.6574-linux-x64.tar.gz",
+        "hash": "sha256-VGGMDAeSyj/ZurGujgg4XoZB8IUruJAgcNL/s7nM7nM="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/T3-Code-0.1.18-nightly.20261220.6504-arm64.deb",
-        "hash": "sha256-8R/X1RbPXBbkuvehENJfYVaVFsuHBN9fjj8XnjPABt0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/T3-Code-0.1.18-nightly.20261221.6574-arm64.deb",
+        "hash": "sha256-8X7PIVmRSpNdOi3+ihYQBbAU0vhdKhCeZSKuehtfSfs="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261220.6504/t3-0.1.18-nightly.20261220.6504-linux-arm64.tar.gz",
-        "hash": "sha256-9pVfwQDWR9aHMcCMf6tp7KqtSCB4pltYLJK2hefpkHY="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/t3-0.1.18-nightly.20261221.6574-linux-arm64.tar.gz",
+        "hash": "sha256-2oiu19fSLZAaMBso2eUVxaudfR1HNoODNTP6/Z/yNIE="
       }
     }
   }
