@@ -1,24 +1,24 @@
 {
-  "version": "0.1.18-nightly.20261221.6574",
+  "version": "0.1.18-nightly.20261222.6614",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/T3-Code-0.1.18-nightly.20261221.6574-amd64.deb",
-        "hash": "sha256-0Jdp13Ry9fzEjR7q5NOBf9WH8HmcVZFTOTheEDkPMJQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/T3-Code-0.1.18-nightly.20261222.6614-amd64.deb",
+        "hash": "sha256-9JrLq3VU7xQjR7m/KxKAGGQFsRHXLe908D6yRMSTzzs="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/t3-0.1.18-nightly.20261221.6574-linux-x64.tar.gz",
-        "hash": "sha256-VGGMDAeSyj/ZurGujgg4XoZB8IUruJAgcNL/s7nM7nM="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/t3-0.1.18-nightly.20261222.6614-linux-x64.tar.gz",
+        "hash": "sha256-upsxyqC3suttAxMjzxkMc7yQHveHB1xSisZzWB8sH1o="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/T3-Code-0.1.18-nightly.20261221.6574-arm64.deb",
-        "hash": "sha256-8X7PIVmRSpNdOi3+ihYQBbAU0vhdKhCeZSKuehtfSfs="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/T3-Code-0.1.18-nightly.20261222.6614-arm64.deb",
+        "hash": "sha256-gPTdgcqhUi8fT8750rXCsVtGtmuh4sA5vlR6ihr+WrU="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261221.6574/t3-0.1.18-nightly.20261221.6574-linux-arm64.tar.gz",
-        "hash": "sha256-2oiu19fSLZAaMBso2eUVxaudfR1HNoODNTP6/Z/yNIE="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/t3-0.1.18-nightly.20261222.6614-linux-arm64.tar.gz",
+        "hash": "sha256-xK4F83PlBWjdS+uwvalnkAHTFD8NxDQ3sihtIB4hgyY="
       }
     }
   }
