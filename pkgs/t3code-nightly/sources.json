@@ -1,24 +1,24 @@
 {
-  "version": "0.1.18-nightly.20261222.6614",
+  "version": "0.1.18-nightly.20261223.6670",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/T3-Code-0.1.18-nightly.20261222.6614-amd64.deb",
-        "hash": "sha256-9JrLq3VU7xQjR7m/KxKAGGQFsRHXLe908D6yRMSTzzs="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/T3-Code-0.1.18-nightly.20261223.6670-amd64.deb",
+        "hash": "sha256-+rGJsjUqhlA/B4RKn+GgQfgAkhrOJSiyxPhFweUnsV0="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/t3-0.1.18-nightly.20261222.6614-linux-x64.tar.gz",
-        "hash": "sha256-upsxyqC3suttAxMjzxkMc7yQHveHB1xSisZzWB8sH1o="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/t3-0.1.18-nightly.20261223.6670-linux-x64.tar.gz",
+        "hash": "sha256-gJ1fluKimpWelBd4T1sr0rE1ivnj1UwIaxTEmX6YoN8="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/T3-Code-0.1.18-nightly.20261222.6614-arm64.deb",
-        "hash": "sha256-gPTdgcqhUi8fT8750rXCsVtGtmuh4sA5vlR6ihr+WrU="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/T3-Code-0.1.18-nightly.20261223.6670-arm64.deb",
+        "hash": "sha256-5RcryLPQhFvu5po526OkC3dv/etHGivgTBfMFcRaaOg="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261222.6614/t3-0.1.18-nightly.20261222.6614-linux-arm64.tar.gz",
-        "hash": "sha256-xK4F83PlBWjdS+uwvalnkAHTFD8NxDQ3sihtIB4hgyY="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/t3-0.1.18-nightly.20261223.6670-linux-arm64.tar.gz",
+        "hash": "sha256-eKRWRbm8cnHPCF+HT74A0/xhC8gxYjiv5mMCctFSM2Y="
       }
     }
   }
