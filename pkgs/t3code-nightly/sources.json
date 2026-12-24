@@ -1,24 +1,24 @@
 {
-  "version": "0.1.18-nightly.20261223.6670",
+  "version": "0.1.18-nightly.20261224.6720",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/T3-Code-0.1.18-nightly.20261223.6670-amd64.deb",
-        "hash": "sha256-+rGJsjUqhlA/B4RKn+GgQfgAkhrOJSiyxPhFweUnsV0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261224.6720/T3-Code-0.1.18-nightly.20261224.6720-amd64.deb",
+        "hash": "sha256-HFYMlRff+HICcYNSY1IFQhIuJQoDw8Z85YGhIG3tXQc="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/t3-0.1.18-nightly.20261223.6670-linux-x64.tar.gz",
-        "hash": "sha256-gJ1fluKimpWelBd4T1sr0rE1ivnj1UwIaxTEmX6YoN8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261224.6720/t3-0.1.18-nightly.20261224.6720-linux-x64.tar.gz",
+        "hash": "sha256-2KPbnDm1jjG+DT28MZkZVEMgTjTAVnht59wf732Ea8k="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/T3-Code-0.1.18-nightly.20261223.6670-arm64.deb",
-        "hash": "sha256-5RcryLPQhFvu5po526OkC3dv/etHGivgTBfMFcRaaOg="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261224.6720/T3-Code-0.1.18-nightly.20261224.6720-arm64.deb",
+        "hash": "sha256-J4Uo+9/oIFX9pJ0OS0kiNh6bLY4SAJgmcH7rZwkdQUI="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261223.6670/t3-0.1.18-nightly.20261223.6670-linux-arm64.tar.gz",
-        "hash": "sha256-eKRWRbm8cnHPCF+HT74A0/xhC8gxYjiv5mMCctFSM2Y="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261224.6720/t3-0.1.18-nightly.20261224.6720-linux-arm64.tar.gz",
+        "hash": "sha256-joAM9J0W0/w+LFZkgNSUKYGqwYR0g2sIOG1DeuaBfxg="
       }
     }
   }
