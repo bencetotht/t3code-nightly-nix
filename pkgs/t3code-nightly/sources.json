@@ -1,24 +1,24 @@
 {
-  "version": "0.1.18-nightly.20261225.6774",
+  "version": "0.1.19-nightly.20261226.6820",
   "sources": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/T3-Code-0.1.18-nightly.20261225.6774-amd64.deb",
-        "hash": "sha256-Pn2OWo4j6XRg/qvJh0OSfpuQ2YDH+B72n+TphnphWQU="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.19-nightly.20261226.6820/T3-Code-0.1.19-nightly.20261226.6820-amd64.deb",
+        "hash": "sha256-uOAYbtoEWQbf+XLr94Ey3XgDVYbw4vVB03aOEdpuCqU="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/t3-0.1.18-nightly.20261225.6774-linux-x64.tar.gz",
-        "hash": "sha256-i6F71X5H4V8pImwoGrr88UDzRQglIPqfLPK66iNwbF8="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.19-nightly.20261226.6820/t3-0.1.19-nightly.20261226.6820-linux-x64.tar.gz",
+        "hash": "sha256-2m0LvTUUR+iSJH2KGv248czxh0w7trAf4QXyoHK8jUk="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/T3-Code-0.1.18-nightly.20261225.6774-arm64.deb",
-        "hash": "sha256-OPNL8gvZV14F8eRXY1+ZqqaTlVwgBdmxeoTt+FfxH3Q="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.19-nightly.20261226.6820/T3-Code-0.1.19-nightly.20261226.6820-arm64.deb",
+        "hash": "sha256-6G23w/2JlEHexzGTGGkQbN3baG6J5nNc5Pr+QtWuf74="
       },
       "cli": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6774/t3-0.1.18-nightly.20261225.6774-linux-arm64.tar.gz",
-        "hash": "sha256-oYGhtCOXl1VfWaXmVyL1meAibmZJxclE0fyxAauNFbk="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.19-nightly.20261226.6820/t3-0.1.19-nightly.20261226.6820-linux-arm64.tar.gz",
+        "hash": "sha256-7XG9p5IlMyYMCtHkgVTZeG/JDdqUJujxXYI/CMnwtd8="
       }
     }
   }
